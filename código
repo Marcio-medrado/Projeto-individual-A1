@@ -1,0 +1,18 @@
+pipeline:
+  name: supervised_classification_exp04
+  dataset: seeds  # Exemplo de dataset comum no repositório
+  
+model:
+  type: MLP
+  input_dim: 7      # Ajustado conforme o dataset original
+  hidden_dim: 128   # MODIFICAÇÃO REALIZADA: Alterado de 64 para 128
+  output_dim: 3
+  
+training:
+  epochs: 50
+  learning_rate: 0.001
+  batch_size: 16
+
+mlflow:
+  experiment_name: "Projeto_Individual_Marci"
+  run_name: "hidden_dim_128_test"
